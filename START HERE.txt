@@ -1,0 +1,19 @@
+SLATT WARD WEBSITE
+
+This ZIP contains the current static website: HTML, CSS, JavaScript, product photos, fonts and other assets. Enquiry buttons are connected to WhatsApp +971 50 598 0675.
+
+TO PREVIEW
+1. Extract the ZIP into a folder.
+2. Open a terminal in that folder.
+3. Run: python -m http.server 8000
+4. Open http://localhost:8000 in your browser.
+
+Use a local web server rather than double-clicking index.html, because the site uses root-relative asset links.
+
+TO HOST
+Upload the contents of this folder to the web root of a static website host. Keep index.html at the root and retain all asset folders.
+
+TO EDIT
+Edit the HTML, CSS and JavaScript files in a code editor. Changes to this ZIP do not automatically update the published website.
+
+This is the static website export, not a WordPress admin installation or database backup.

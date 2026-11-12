@@ -1,0 +1,53 @@
+/* Presentation changes scoped to the two collection sections only. */
+#sculpture-collections{background:#26372f;color:#f4f0e5;border-radius:28px;padding:52px 42px 56px;margin-block:64px;position:relative;isolation:isolate;overflow:hidden}
+#sculpture-collections:before{content:'';position:absolute;width:420px;height:420px;right:-160px;top:-200px;border:1px solid #c9b88a25;border-radius:50%;box-shadow:0 0 0 55px #c9b88a09,0 0 0 110px #c9b88a05;z-index:-1}
+#sculpture-collections .sw-overline{color:#c8b98f}
+#sculpture-collections h2{color:#f6f1e3;max-width:650px}
+#sculpture-collections .sw-section-description{color:#b4c0b0}
+#sculpture-collections .sw-text-link{color:#ead9b5;border-color:#a49b73}
+#sculpture-collections .sw-sculpture-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:25px;align-items:start;padding-top:14px}
+#sculpture-collections .sw-sculpture-card{min-width:0;display:block;transition:transform .7s cubic-bezier(.2,.7,.2,1),opacity .7s ease}
+#sculpture-collections .sw-sculpture-card:nth-child(even){margin-top:46px}
+#sculpture-collections .sw-image-frame{aspect-ratio:.9;border-radius:150px 150px 10px 10px;background:#e1d7c5;box-shadow:0 16px 32px #0e201d40;position:relative;border:1px solid #d1bc8a55}
+#sculpture-collections .sw-image-frame:after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,#fff3 49%,transparent 65%);transform:translateX(-130%);transition:transform .85s ease;pointer-events:none}
+#sculpture-collections .sw-sculpture-card img{width:100%;height:100%;object-fit:cover;transition:transform .85s cubic-bezier(.2,.7,.2,1),filter .85s ease}
+#sculpture-collections .sw-sculpture-card:hover{transform:translateY(-7px)}
+#sculpture-collections .sw-sculpture-card:hover img{transform:scale(1.055);filter:saturate(1.06)}
+#sculpture-collections .sw-sculpture-card:hover .sw-image-frame:after{transform:translateX(130%)}
+#sculpture-collections .sw-sculpture-meta{padding:20px 28px 16px 0;border-color:#93a18b55}
+#sculpture-collections .sw-sculpture-meta h3{font-size:clamp(21px,2vw,29px);color:#f6f0df}
+#sculpture-collections .sw-sculpture-meta p{color:#bdc7b8;font-size:11px}
+#sculpture-collections .sw-sculpture-meta>span{color:#d1b780;transition:transform .3s}
+#sculpture-collections .sw-sculpture-card:hover .sw-sculpture-meta>span{transform:translate(3px,-3px)}
+#product-collections{background:#e6e1d5;border-top:0;border-bottom:0;padding-block:72px;overflow:hidden}
+#product-collections .sw-section-head{padding-right:210px}
+#product-collections .sw-carousel-controls{display:flex;justify-content:flex-end;align-items:center;gap:10px;margin:-76px 0 28px;min-height:48px}
+#product-collections .sw-carousel-meter{width:82px;height:2px;background:#beb49e;margin-right:9px;overflow:hidden}
+#product-collections .sw-carousel-meter>span{height:100%;display:block;width:25%;background:#52634b;transition:width .4s ease}
+#product-collections .sw-carousel-controls button{display:grid;place-items:center;width:44px;height:44px;border:1px solid #798068;border-radius:50%;background:transparent;color:#344631;padding:0;transition:background .25s,color .25s,transform .25s}
+#product-collections .sw-carousel-controls button:hover:not(:disabled){background:#344631;color:#f6f0e0;transform:translateY(-2px)}
+#product-collections .sw-carousel-controls button:disabled{opacity:.3;cursor:default}
+#product-collections .sw-carousel-controls button:focus-visible,#sw-collection-track:focus-visible{outline:2px solid #987a45;outline-offset:5px}
+#product-collections .sw-carousel-controls svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.5}
+#product-collections .sw-scenes-grid{display:flex;gap:26px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-padding-inline:2px;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:#9d957e transparent;padding:6px 2px 26px;align-items:flex-start}
+#product-collections .sw-scene{flex:0 0 calc(50% - 13px);min-width:0;display:grid;grid-template-columns:1.05fr 1fr;background:#f6f2e8;border:1px solid #cec5b1;border-radius:18px;overflow:hidden;scroll-snap-align:start;box-shadow:0 10px 24px #3c392c0b;transition:transform .7s cubic-bezier(.2,.7,.2,1),opacity .7s ease,box-shadow .4s ease}
+#product-collections .sw-scene:hover{box-shadow:0 16px 30px #3c392c20}
+#product-collections .sw-scene-image{aspect-ratio:.83;background:#d8d0bd;min-width:0;align-self:stretch}
+#product-collections .sw-scene-image>img{width:100%;height:100%;object-fit:contain;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+#product-collections .sw-scene:hover .sw-scene-image>img{transform:scale(1.035)}
+#product-collections .sw-scene-number{top:14px;left:14px;border-radius:50%;width:30px;height:30px;display:grid;place-items:center;padding:0;background:#f4eddecc;backdrop-filter:blur(4px);font-size:9px;color:#625b43}
+#product-collections .sw-scene details{min-width:0}
+#product-collections .sw-scene summary{height:100%;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:17px;padding:28px 22px;min-height:220px}
+#product-collections .sw-scene summary h3{font-size:clamp(23px,2.25vw,33px);line-height:1.12;letter-spacing:-.035em}
+#product-collections .sw-scene summary>span{font-size:10px;display:flex;gap:18px;align-items:center;color:#77765e;white-space:normal}
+#product-collections .sw-scene summary b{border:1px solid #b2ab95;border-radius:50%;width:26px;height:26px;margin:0;display:grid;place-items:center;float:none;font-size:16px;color:#58694e}
+#product-collections .sw-scene details[open] summary{height:auto;min-height:0;padding-bottom:15px}
+#product-collections .sw-scene ul{padding:0 18px 12px}
+#product-collections .sw-scene li a{font-size:10px;gap:10px;line-height:1.45;padding:9px 0}
+#product-collections .sw-scene li img{width:37px;height:44px;border-radius:3px}
+#product-collections .sw-scene li b{font-size:14px}
+#sculpture-collections .sw-motion-pending,#product-collections .sw-motion-pending{opacity:0;transform:translateY(24px)}
+#sculpture-collections .sw-motion-revealed,#product-collections .sw-motion-revealed{transition-delay:var(--sw-reveal-delay,0ms)}
+@media(max-width:1000px){#sculpture-collections{padding:42px 28px}#sculpture-collections .sw-sculpture-grid{gap:18px}#sculpture-collections .sw-sculpture-meta h3{font-size:21px}#product-collections .sw-scene{flex-basis:76%}#product-collections .sw-scene summary h3{font-size:29px}}
+@media(max-width:700px){#sculpture-collections{padding:34px 20px 38px;border-radius:20px;margin-block:38px}#sculpture-collections .sw-section-head{display:block}#sculpture-collections .sw-text-link{display:inline-block;margin-top:20px}#sculpture-collections .sw-sculpture-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:25px 16px;padding-top:3px}#sculpture-collections .sw-sculpture-card:nth-child(even){margin-top:30px}#sculpture-collections .sw-sculpture-meta{padding-top:15px}#sculpture-collections .sw-sculpture-meta h3{font-size:21px}#sculpture-collections .sw-sculpture-meta p{font-size:10px}#product-collections{padding-block:46px}#product-collections .sw-section-head{padding-right:0;margin-bottom:20px}#product-collections .sw-carousel-controls{margin:0 0 18px;min-height:40px}#product-collections .sw-carousel-controls button{width:38px;height:38px}#product-collections .sw-carousel-meter{flex:1;max-width:none;margin-right:14px}#product-collections .sw-scenes-grid{gap:16px;padding-bottom:20px}#product-collections .sw-scene{flex-basis:92%;grid-template-columns:1fr 1fr;border-radius:14px}#product-collections .sw-scene-image{aspect-ratio:.83}#product-collections .sw-scene summary{padding:20px 14px;min-height:200px;gap:13px}#product-collections .sw-scene summary h3{font-size:25px}#product-collections .sw-scene summary>span{font-size:9px;gap:12px}#product-collections .sw-scene ul{padding:0 12px 10px}#product-collections .sw-scene li a{font-size:9px;gap:7px}#product-collections .sw-scene li img{width:28px;height:35px}}
+@media(prefers-reduced-motion:reduce){#sculpture-collections .sw-sculpture-card,#sculpture-collections .sw-sculpture-card img,#sculpture-collections .sw-image-frame:after,#product-collections .sw-scene,#product-collections .sw-scene-image>img,#product-collections .sw-carousel-controls button,#product-collections .sw-carousel-meter>span{transition:none!important}#sculpture-collections .sw-motion-pending,#product-collections .sw-motion-pending{opacity:1!important;transform:none!important}#sculpture-collections .sw-sculpture-card:hover,#sculpture-collections .sw-sculpture-card:hover img,#product-collections .sw-scene:hover .sw-scene-image>img{transform:none!important}#sw-collection-track{scroll-behavior:auto!important}}

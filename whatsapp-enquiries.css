@@ -1,0 +1,10 @@
+.sw-wa-panel{background:#112339;color:#edf5ff;padding:32px;border:1px solid #31536c;border-radius:16px;margin-block:12px}
+.sw-wa-panel h3{color:#edf5ff!important;font:400 clamp(25px,2.6vw,38px)/1.2 Georgia,serif;margin:16px 0}
+.sw-wa-panel p{color:#bdcfde!important;font-size:14px;line-height:1.8;margin:0 0 22px}
+.sw-wa-cta,.sw-wa-floating{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#25d366!important;color:#062d19!important;border:1px solid #25d366;border-radius:8px;padding:15px 22px;font:600 14px/1.4 Arial,Tahoma,sans-serif;text-decoration:none!important;white-space:normal;min-height:48px}
+.sw-wa-cta:hover,.sw-wa-floating:hover{background:#62e693!important;color:#062d19!important}.sw-wa-cta:focus-visible,.sw-wa-floating:focus-visible{outline:2px solid #fff;outline-offset:4px}
+.sw-wa-panel .sw-wa-number{margin:16px 0 0;font-size:13px;color:#a7c4d7!important}
+.sw-product-whatsapp{width:100%;margin:14px 0 24px}
+.sw-wa-floating{position:fixed;right:22px;bottom:24px;z-index:9999;border-radius:28px;box-shadow:0 5px 24px #0005;padding:13px 20px}
+.sw-wa-floating>span:first-child{font-size:22px;line-height:1}.scrollToTop{bottom:94px!important}
+@media(max-width:700px){.sw-wa-panel{padding:24px}.sw-wa-floating{right:14px;bottom:calc(16px + env(safe-area-inset-bottom));padding:11px 16px;font-size:12px}.sw-wa-cta{font-size:13px;padding:13px 18px}}

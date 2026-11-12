@@ -1,0 +1,14 @@
+/* Background decoration and floating controls preserve existing layout. */
+.sw-home main{background-image:linear-gradient(#0a1223b8,#0a1223df),url('/dubai-skyline.svg');background-repeat:repeat-y;background-position:center top;background-size:100% 850px}
+.sw-home .sw-selection,.sw-home .sw-invitation{background-image:linear-gradient(#10213bb8,#10213bdf),url('/dubai-skyline.svg');background-size:cover,100% auto;background-position:center,bottom center;background-repeat:no-repeat}
+.sw-language-switch{position:fixed;z-index:10000;bottom:24px;left:20px;display:flex;gap:3px;padding:4px;background:#0b192def;border:1px solid #7894ac80;border-radius:24px;box-shadow:0 4px 20px #0005;direction:ltr}
+.sw-language-switch button{font:500 12px/1.3 Arial,Tahoma,sans-serif;letter-spacing:0;border:0;border-radius:20px;padding:8px 12px;background:transparent;color:#deebf6;min-height:32px;cursor:pointer}
+.sw-language-switch button[aria-pressed="true"]{background:#71e3df;color:#081d2d}.sw-language-switch button:focus-visible{outline:2px solid white;outline-offset:2px}
+html[lang="ar"] .sw-arabic-text{direction:rtl;unicode-bidi:plaintext;letter-spacing:normal}
+@media(max-width:700px){.sw-language-switch{bottom:14px;left:12px}.sw-language-switch button{padding:7px 10px;font-size:11px}}
+/* Keep the switch clear of the product enquiry button. */
+.sw-language-switch{top:120px;right:16px;bottom:auto;left:auto}
+@media(max-width:700px){.sw-language-switch{top:120px;right:12px;bottom:auto;left:auto}}
+.sw-home #collections,.sw-home #sculpture-collections,.sw-home .sw-invitation{background-image:linear-gradient(#0a122380,#0a1223a0),url('/dubai-skyline.svg');background-repeat:no-repeat;background-position:center,bottom center;background-size:cover,100% auto}
+.sw-home #collections{background-position:center,center 12px;background-size:cover,100% auto}
+.sw-home #collections,.sw-home #sculpture-collections{background:linear-gradient(#0a122380,#0a1223a0) center/cover no-repeat,url('/dubai-skyline.svg') center 12px/100% auto no-repeat,#0e1b30!important}
