@@ -1,0 +1,3 @@
+/* Keep the uploaded artwork in its original colours and proportions. */
+img.sw-crest-logo{object-fit:contain!important;filter:none!important}
+.wd-product-brands img.sw-crest-logo{height:auto;aspect-ratio:3/2}
