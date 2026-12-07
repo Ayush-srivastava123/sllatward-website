@@ -190,5 +190,11 @@
   "Enquire on WhatsApp": "استفسر عبر واتساب",
   "Admin login": "دخول الإدارة",
   "Want to customize a product?": "هل ترغب في تخصيص منتج؟",
-  "Pause banner movement": "إيقاف حركة الشريط"
+  "Pause banner movement": "إيقاف حركة الشريط",
+  "Close enquiry form": "إغلاق نموذج الاستفسار",
+  "Tell us what you have in mind. We’ll continue the conversation on WhatsApp.": "أخبرنا بما ترغب فيه وسنتابع الحديث معك عبر واتساب.",
+  "Your name": "اسمك",
+  "Product or project name": "اسم المنتج أو المشروع",
+  "Preferred size, colour, finish or quantity (optional)": "المقاس أو اللون أو التشطيب أو الكمية المفضلة (اختياري)",
+  "Continue on WhatsApp": "متابعة عبر واتساب"
 }

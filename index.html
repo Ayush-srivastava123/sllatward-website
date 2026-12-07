@@ -64,6 +64,26 @@
     <a class="sw-gallery-link" href="https://wa.me/971505980675?text=Hello%20Slatt%20Ward%2C%20I%E2%80%99d%20like%20to%20discuss%20a%20custom%20piece.%0APiece%20or%20idea%3A%0APreferred%20size%2C%20colour%20and%20finish%3A%0AQuantity%3A" target="_blank" rel="noopener noreferrer">Discuss a custom order <span aria-hidden="true">&#8599;</span></a>
     <a class="sw-text-link sw-story-about" href="/about-us/">About Slatt Ward</a>
   </div>
-</section></main>
+</section>
+<dialog class="sw-enquiry-dialog" id="sw-enquiry-dialog" aria-labelledby="sw-enquiry-title" aria-describedby="sw-enquiry-intro">
+  <button class="sw-enquiry-close" type="button" aria-label="Close enquiry form">&times;</button>
+  <h2 id="sw-enquiry-title" tabindex="-1" autofocus>Want to customize a product?</h2>
+  <p id="sw-enquiry-intro">Tell us what you have in mind. We’ll continue the conversation on WhatsApp.</p>
+  <form action="https://wa.me/971505980675" method="get" target="_blank" rel="noopener noreferrer">
+    <label>Your name
+      <input id="sw-enquiry-name" type="text" autocomplete="name" maxlength="100" required>
+    </label>
+    <label>Product or project name
+      <input id="sw-enquiry-product" type="text" maxlength="150" required>
+    </label>
+    <label>Preferred size, colour, finish or quantity (optional)
+      <textarea id="sw-enquiry-details" rows="3" maxlength="600"></textarea>
+    </label>
+    <input type="hidden" name="text">
+    <button class="sw-enquiry-submit" type="submit">Continue on WhatsApp</button>
+  </form>
+</dialog>
+<script defer src="/custom-enquiry.js"></script>
+</main>
 <footer class="sw-footer sw-wrap"><div class="sw-footer-top"><div><a href="/" class="sw-footer-brand" style="display:block"><img class="sw-crest-logo" src="/slatt-ward-gold-logo.png" alt="Slatt Ward"></a><p>Objects with presence. Spaces with soul.<br>Sculptures, art and lighting for considered interiors.</p></div><div><h4>Explore</h4><ul><li><a href="#collections">The collections</a></li><li><a href="/shop/">Full catalogue</a></li><li><a href="/about-us/">Our story</a></li></ul></div><div><h4>Connect</h4><ul><li><a class="sw-wa-footer-link" href="https://wa.me/971505980675?text=Hello%20Slatt%20Ward%2C%20I%20would%20like%20to%20enquire%20about%20your%20collection." target="_blank" rel="noopener noreferrer" data-whatsapp-enquiry>Enquire on WhatsApp ↗</a></li><li><a href="/privacy-policy/">Privacy policy</a></li><li><a href="/terms-and-conditions/">Terms & conditions</a></li></ul></div></div><div class="sw-footer-bottom"><span>© 2026 Slatt Ward</span><span>A collection of art, form & everyday inspiration.</span></div></footer>
 <dialog class="sw-search-dialog" id="sw-search-dialog"><button class="sw-search-close" aria-label="Close search">×</button><h2>Find your next piece.</h2><label for="sw-search" class="sw-overline">Search the catalogue</label><input id="sw-search" type="search" placeholder="Try deer, sculpture, light…" autocomplete="off"><div class="sw-search-results" aria-live="polite"></div></dialog><script src="/slatt-home.js"></script><script src="/site-language.js"></script><a class="sw-wa-floating" href="https://wa.me/971505980675?text=Hello%20Slatt%20Ward%2C%20I%20would%20like%20to%20enquire%20about%20your%20collection." target="_blank" rel="noopener noreferrer" data-whatsapp-enquiry><span aria-hidden="true">◉</span> <span>WhatsApp enquiry</span></a><script src="/whatsapp-enquiries.js"></script></body></html>
