@@ -29,3 +29,31 @@ body:not(.sw-home) :is(h1,h2,h3,h4,.wd-entities-title){font-family:Georgia,'Time
 .sw-brand,.sw-footer-brand{position:relative}
 .sw-brand-credit{position:absolute;inset-inline:0;bottom:-11px;display:block;white-space:nowrap;text-align:center;font:400 9px/11px Arial,Helvetica,sans-serif;letter-spacing:.025em;color:#5d6057}
 @media(max-width:850px){.sw-header .sw-brand-credit{font-size:8px;line-height:10px;bottom:-10px}}
+
+.sw-header-tools .sw-admin-login {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 6px 12px;
+  border: 1px solid #84682c;
+  color: #e7bd54;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.sw-header-tools .sw-admin-login:is(:hover, :focus-visible) {
+  background: #e7bd54;
+  color: #101010;
+}
+
+.sw-header-tools .sw-admin-login:focus-visible {
+  outline: 2px solid #e7bd54;
+  outline-offset: 3px;
+}
+
+@media (max-width: 460px) {
+  .sw-header-tools .sw-contact { display: none; }
+  .sw-header-tools .sw-admin-login { padding-inline: 8px; }
+}

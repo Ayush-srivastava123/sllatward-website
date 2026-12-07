@@ -32,3 +32,47 @@ iframe[src*="razorpay.com/widgets/affordability"],
 
 /* Stock Status is not used by the catalogue. */
 .wd-widget-stock-status{display:none!important}
+
+/* Omit the sidebar card when its only remaining filters are hidden. */
+.sw-catalogue .elementor-widget-wd_sidebar:has(> .elementor-widget-container):not(:has(> .elementor-widget-container > .sidebar-widget:not(.widget_price_filter, .wd-widget-stock-status))) {
+  display: none !important;
+}
+
+.sw-catalogue .sw-page-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  padding-block: 28px;
+}
+
+.sw-catalogue .sw-page-navigation a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 10px 20px;
+  border: 1px solid #e7bd54;
+  background: #101010;
+  color: #e7bd54;
+}
+
+.sw-catalogue .sw-page-navigation a:is(:hover, :focus-visible) {
+  background: #e7bd54;
+  color: #101010;
+}
+
+.sw-catalogue .sw-page-navigation a:focus-visible {
+  outline: 2px solid #ffdc7d;
+  outline-offset: 3px;
+}
+
+html[lang="ar"] .sw-page-navigation [aria-hidden="true"] {
+  transform: scaleX(-1);
+}
+
+.product-grid-item:has([data-retired-product]),
+.wd-product-nav-btn:has([data-retired-product]),
+a[data-retired-product] {
+  display: none !important;
+}

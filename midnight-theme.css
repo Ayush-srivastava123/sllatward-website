@@ -50,3 +50,33 @@ body.sw-catalogue :is(.dabas-order-hours,.dabas-social-text,.dabas-form-title,.d
 body.sw-catalogue .dabas-order-icon{background:#6de3df!important;color:#092335!important}
 body.sw-catalogue :is(.dabas-contact-icon,.dabas-arrow){color:#8debe4!important}
 .scrollToTop{background:#16324f!important;color:#9bece7!important;box-shadow:0 5px 20px #0004!important}.scrollToTop:after{color:#9bece7!important}
+
+/* Match the product information controls to the gold catalogue accents. */
+.sw-catalogue.single-product .wd-accordion-title :is(.wd-accordion-title-text, .wd-accordion-opener) {
+  color: #e7bd54;
+}
+
+.sw-catalogue.single-product .wd-accordion-title:is(:hover, :focus-visible, .wd-active) :is(.wd-accordion-title-text, .wd-accordion-opener) {
+  color: #ffdc7d;
+}
+
+.sw-catalogue.single-product .wd-accordion-title:focus-visible {
+  outline: 2px solid #e7bd54;
+  outline-offset: 2px;
+}
+
+.sw-catalogue .sw-header .sw-nav .sw-nav-home {
+  width: fit-content;
+  padding: 6px 14px;
+  border: 1px solid #84682c;
+  color: #e7bd54 !important;
+}
+
+.sw-catalogue .sw-header .sw-nav .sw-nav-home:is(:hover, :focus-visible) {
+  background: #e7bd54;
+  color: #101010 !important;
+}
+
+.sw-catalogue .sw-header .sw-nav .sw-nav-home::after {
+  content: none;
+}

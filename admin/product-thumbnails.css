@@ -1,0 +1,13 @@
+a[data-slatt-thumbnail] {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+a[data-slatt-thumbnail]::before {
+  content: "";
+  flex: 0 0 48px;
+  height: 48px;
+  border-radius: 6px;
+  background: #f1f2f4 var(--slatt-thumbnail) center / contain no-repeat;
+}

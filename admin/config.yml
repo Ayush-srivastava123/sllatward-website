@@ -1,0 +1,51 @@
+backend:
+  name: git-gateway
+  branch: main
+
+local_backend:
+  url: http://127.0.0.1:8082/api/v1
+
+site_url: https://sllatward.com
+logo_url: /slatt-ward-gold-logo.png
+media_folder: wp-content/uploads/catalogue
+public_folder: /wp-content/uploads/catalogue
+
+collections:
+  - name: products
+    label: Products
+    label_singular: Product
+    folder: content/products
+    extension: json
+    format: json
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    preview_path: "product/{{slug}}/"
+    editor:
+      preview: false
+    fields:
+      - { label: Product name, name: title, widget: string }
+      - { label: Description, name: description, widget: text, required: false }
+      - { label: Main photo, name: image, widget: image, choose_url: false }
+      - label: Category
+        name: category
+        widget: select
+        options:
+          - { label: Sculptures, value: sculptures }
+          - { label: Animal sculptures, value: sculptures/animal-sculptures }
+          - { label: Bhagwan sculptures, value: sculptures/bhagwan-sculptures }
+          - { label: Human sculptures, value: sculptures/human-sculptures }
+          - { label: Portrait sculptures, value: sculptures/portrait-sculpture }
+          - { label: Sculp Light, value: sculp-light }
+          - { label: Artifacts, value: artifacts }
+          - { label: Vases, value: vases }
+          - { label: Modern Art, value: modern-art }
+      - { label: SKU, name: sku, widget: string, required: false }
+      - { label: Visible on website, name: published, widget: boolean, default: true }
+      - label: Signature piece order
+        name: signature
+        widget: number
+        value_type: int
+        min: 1
+        required: false
+        hint: Leave blank for regular products. The homepage displays the first three marked products in ascending order.

@@ -5,6 +5,7 @@
 .sw-wa-cta:hover,.sw-wa-floating:hover{background:#62e693!important;color:#062d19!important}.sw-wa-cta:focus-visible,.sw-wa-floating:focus-visible{outline:2px solid #fff;outline-offset:4px}
 .sw-wa-panel .sw-wa-number{margin:16px 0 0;font-size:13px;color:#a7c4d7!important}
 .sw-product-whatsapp{width:100%;margin:14px 0 24px}
+.dabas-order-box .sw-order-custom-note{margin:0 0 16px;color:var(--sw-ink,#edf5ff);line-height:1.55}
 .sw-wa-floating{position:fixed;right:22px;bottom:24px;z-index:9999;border-radius:28px;box-shadow:0 5px 24px #0005;padding:13px 20px}
 .sw-wa-floating>span:first-child{font-size:22px;line-height:1}.scrollToTop{bottom:94px!important}
 @media(max-width:700px){.sw-wa-panel{padding:24px}.sw-wa-floating{right:14px;bottom:calc(16px + env(safe-area-inset-bottom));padding:11px 16px;font-size:12px}.sw-wa-cta{font-size:13px;padding:13px 18px}}
