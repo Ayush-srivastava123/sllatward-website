@@ -126,6 +126,93 @@ body.sw-home {
   background: #101010;
 }
 
+.sw-custom-ticker {
+  position: absolute;
+  inset: 104px 0 auto;
+  display: flex;
+  align-items: stretch;
+  background: #16120d;
+  border-bottom: 1px solid var(--sw-gold-border);
+}
+
+.sw-home .sw-custom-ticker-link {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  color: var(--sw-gold);
+}
+
+.sw-custom-ticker-link:focus-visible {
+  outline-offset: -3px;
+}
+
+.sw-custom-ticker-track {
+  display: flex;
+  width: max-content;
+  direction: ltr;
+}
+
+.sw-custom-ticker-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: clamp(32px, 8vw, 120px);
+  min-width: calc(100vw - 42px);
+  min-height: 42px;
+  padding-inline: 22px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .05em;
+  white-space: nowrap;
+}
+
+.sw-custom-ticker-line > span {
+  unicode-bidi: plaintext;
+}
+
+.sw-custom-ticker-line[aria-hidden="true"],
+.sw-custom-ticker .sw-custom-ticker-toggle {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .sw-custom-ticker.is-ready .sw-custom-ticker-line[aria-hidden="true"] {
+    display: flex;
+  }
+
+  .sw-custom-ticker.is-ready .sw-custom-ticker-track {
+    animation: sw-custom-ticker-scroll 20s linear infinite;
+  }
+
+  .sw-custom-ticker.is-ready .sw-custom-ticker-toggle {
+    display: grid;
+    flex: 0 0 42px;
+    place-items: center;
+    border: 0;
+    border-inline-start: 1px solid var(--sw-gold-border);
+    background: transparent;
+    color: var(--sw-gold);
+  }
+
+  .sw-custom-ticker-link:is(:hover, :focus-visible) .sw-custom-ticker-track,
+  .sw-custom-ticker:has(.sw-custom-ticker-toggle[aria-pressed="true"]) .sw-custom-ticker-track {
+    animation-play-state: paused;
+  }
+
+  .sw-custom-ticker-toggle[aria-pressed="false"] .sw-ticker-play,
+  .sw-custom-ticker-toggle[aria-pressed="true"] .sw-ticker-pause {
+    display: none;
+  }
+
+  @keyframes sw-custom-ticker-scroll {
+    to { transform: translateX(-50%); }
+  }
+
+  html[dir="rtl"] .sw-custom-ticker-track {
+    animation-direction: reverse;
+  }
+}
+
 .sw-gallery-images {
   position: absolute;
   z-index: -2;
@@ -195,6 +282,8 @@ body.sw-home {
 }
 
 @media (max-width: 850px) {
+  .sw-custom-ticker { inset-block-start: 83px; }
+
   .sw-home .sw-header .sw-nav {
     top: 100%;
     background: #080808;
