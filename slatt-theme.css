@@ -53,6 +53,11 @@ body:not(.sw-home) :is(h1,h2,h3,h4,.wd-entities-title){font-family:Georgia,'Time
   outline-offset: 3px;
 }
 
+/* Keep the hosting badge from covering the floating enquiry button. */
+iframe#nl-badge-frame {
+  display: none !important;
+}
+
 @media (max-width: 460px) {
   .sw-header-tools .sw-contact { display: none; }
   .sw-header-tools .sw-admin-login { padding-inline: 8px; }
